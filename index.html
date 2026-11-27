@@ -33,7 +33,7 @@
   <a class="brand" href="#top">Prabhat Dubey</a>
   <nav aria-label="Sections">
     <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a>
-    <a href="#projects">Projects</a><a href="#patents">Patents</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    <a href="#projects">Projects</a><a href="#side">Side projects</a><a href="#patents">Patents</a><a href="#education">Education</a><a href="#contact">Contact</a>
   </nav>
   <div class="actions">
     <button id="theme" class="btn ghost" aria-label="Toggle light or dark theme">Theme</button>
@@ -77,6 +77,24 @@
   <h2>Key projects</h2>
   <div id="filters" class="filters" role="group" aria-label="Filter projects by domain"></div>
   <div id="project-grid" class="grid"></div>
+</section>
+
+<section id="side">
+  <h2>Side projects</h2>
+  <div class="grid one">
+    <article class="card side">
+      <h3>QuantNSE: a local research workstation for Indian equities</h3>
+      <p class="muted">Python · FastAPI · DuckDB · React · TypeScript</p>
+      <p>A charting and screening workstation for NSE stocks and indices that runs entirely on your machine: no cloud, account or API key. It downloads NSE's public end-of-day files only on request, and a ledger records an outcome for every calendar date, so an interrupted load resumes exactly where it stopped and a gap can never go unnoticed.</p>
+      <ul>
+        <li><b>Correct prices:</b> splits and bonuses are applied as a database view over untouched raw prices, and only when a price gap and NSE's corporate-action feed agree. Anything uncertain waits in a review queue.</li>
+        <li><b>One history per company:</b> ISIN-aware instrument identity joins ticker renames into a single continuous series.</li>
+        <li><b>Honest screening:</b> a screener with a trade simulator that cannot look ahead (next-session entry, ATR stop, transaction costs), reporting success rates with Wilson 95% confidence intervals.</li>
+        <li><b>Quality:</b> 538 automated tests, lint and UI build in GitHub Actions, and a synthetic demo mode so it can be tried without downloading any market data.</li>
+      </ul>
+      <div class="chips"><span>DuckDB</span><span>FastAPI</span><span>React</span><span>TypeScript</span><span>Lightweight Charts</span><span>pytest</span><span>GitHub Actions</span></div>
+    </article>
+  </div>
 </section>
 
 <section id="patents">

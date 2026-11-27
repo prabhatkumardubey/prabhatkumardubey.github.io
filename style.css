@@ -126,3 +126,9 @@ a.btn.ghost{color:var(--text)}
 @keyframes flash{0%,35%{box-shadow:0 0 0 3px var(--accent)}100%{box-shadow:0 0 0 3px transparent}}
 @media (prefers-reduced-motion:reduce){.flash{animation:none;border-color:var(--accent)}}
 @media print{.stats a::after,.callout span{display:none}.callout{border-left-color:#000}}
+
+/* side projects */
+.grid.one{grid-template-columns:1fr}
+.side ul{padding-left:1.2rem;margin:.6rem 0}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.8rem}
+.chips span{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:.1rem .55rem;font-size:.85rem}
