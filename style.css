@@ -132,3 +132,7 @@ a.btn.ghost{color:var(--text)}
 .side ul{padding-left:1.2rem;margin:.6rem 0}
 .chips{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.8rem}
 .chips span{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:.1rem .55rem;font-size:.85rem}
+
+.card.side + .card.side{margin-top:0}
+.links{margin:.9rem 0 0}
+@media print{.links{display:none}}

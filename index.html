@@ -33,7 +33,7 @@
   <a class="brand" href="#top">Prabhat Dubey</a>
   <nav aria-label="Sections">
     <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a>
-    <a href="#projects">Projects</a><a href="#side">Side projects</a><a href="#patents">Patents</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    <a href="#projects">Projects</a><a href="#independent">Independent projects</a><a href="#patents">Patents</a><a href="#education">Education</a><a href="#contact">Contact</a>
   </nav>
   <div class="actions">
     <button id="theme" class="btn ghost" aria-label="Toggle light or dark theme">Theme</button>
@@ -79,9 +79,23 @@
   <div id="project-grid" class="grid"></div>
 </section>
 
-<section id="side">
-  <h2>Side projects</h2>
+<section id="independent">
+  <h2>Independent engineering projects</h2>
   <div class="grid one">
+    <article class="card side">
+      <h3>llmchat: a provider-agnostic LLM chatbot with retrieval, tools and evaluation</h3>
+      <p class="muted">Python · FastAPI · SQLite · Server-Sent Events</p>
+      <p>A chatbot service that runs on Claude, OpenAI-compatible and local models behind one interface and streams replies token by token. Built specification-first: each phase has a functional and technical specification with a requirement-to-test traceability table.</p>
+      <ul>
+        <li><b>Retrieval-augmented answers:</b> overlapping chunking, hybrid keyword and vector search merged by reciprocal rank fusion, optional re-ranking, cited sources and prompt-injection safeguards.</li>
+        <li><b>Tool calling:</b> a provider-neutral agent loop with allow-listed, validated tools, step, time and size limits, and user-scoped document search.</li>
+        <li><b>Security:</b> scrypt password hashing, revocable server-side sessions, strict per-user data isolation and token-bucket rate limiting.</li>
+        <li><b>Measured quality:</b> an evaluation harness with labelled questions, MRR and bootstrap confidence intervals for comparing retrieval strategies.</li>
+        <li><b>Quality:</b> 58 automated tests with CI on GitHub Actions, and an offline mock model so the whole suite runs without API keys.</li>
+      </ul>
+      <div class="chips"><span>FastAPI</span><span>SQLite</span><span>SSE streaming</span><span>RAG</span><span>BM25</span><span>Tool calling</span><span>pytest</span><span>GitHub Actions</span></div>
+      <p class="links"><a class="btn ghost" href="https://github.com/prabhatkumardubey/llm-chatbot" rel="noopener">View on GitHub</a></p>
+    </article>
     <article class="card side">
       <h3>QuantNSE: a local research workstation for Indian equities</h3>
       <p class="muted">Python · FastAPI · DuckDB · React · TypeScript</p>
